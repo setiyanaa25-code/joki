@@ -1,0 +1,62 @@
+/* ==========================================================
+   SHOPNOW - RESPONSIVE
+   ========================================================== */
+
+@media (max-width: 1024px) {
+    .cart-container { grid-template-columns: 1fr; }
+    .cart-summary { position: relative; top: 0; }
+    .detail-container { grid-template-columns: 1fr; }
+    .profile-container { grid-template-columns: 1fr; }
+    .checkout-container { grid-template-columns: 1fr; }
+    .admin-sidebar { width: 210px; }
+}
+
+@media (max-width: 900px) {
+    .navbar { flex-direction: column; align-items: stretch; gap: 12px; }
+    .search-box { max-width: 100%; order: 3; }
+    .navbar nav { justify-content: center; flex-wrap: wrap; gap: 16px; }
+
+    .admin-layout { flex-direction: column; }
+    .admin-sidebar { width: 100%; }
+    .admin-sidebar ul { flex-direction: row; flex-wrap: wrap; }
+    .admin-content { padding: 20px; }
+}
+
+@media (max-width: 768px) {
+    .hero { flex-direction: column; text-align: center; padding: 40px 6%; }
+    .hero-content h1 { font-size: 30px; }
+
+    .auth-container { grid-template-columns: 1fr; }
+    .auth-image { display: none; }
+    .auth-box { padding: 30px 24px; }
+
+    .invoice-info { grid-template-columns: 1fr; }
+    .invoice-header { flex-direction: column; }
+    .invoice-title { text-align: left; }
+
+    .cart-item {
+        grid-template-columns: 60px 1fr;
+        row-gap: 10px;
+    }
+    .cart-item .qty-control,
+    .cart-item .cart-item-total,
+    .cart-item .remove-btn {
+        grid-column: 2 / 3;
+    }
+
+    .demo-account { flex-direction: column; gap: 10px; }
+}
+
+@media (max-width: 560px) {
+    .page-header h1 { font-size: 26px; }
+    .product-container { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
+    .product-info h3 { font-size: 13px; min-height: 34px; }
+    .filter-section { flex-direction: column; }
+    .filter-box select { width: 100%; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .stat-container { grid-template-columns: 1fr 1fr; }
+    .action-button { flex-direction: column; }
+    .invoice-action { flex-direction: column; }
+    .invoice-action button { width: 100%; justify-content: center; }
+    .admin-header { flex-direction: column; align-items: flex-start; gap: 10px; }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+<rect width="100%" height="100%" fill="#fca5a5"/>
+<circle cx="200" cy="160" r="70" fill="#7f1d1d" opacity="0.15"/>
+<text x="50%" y="52%" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#7f1d1d" text-anchor="middle" dominant-baseline="middle">Topi</text>
+<text x="50%" y="62%" font-family="Arial, sans-serif" font-size="14" fill="#7f1d1d" text-anchor="middle" opacity="0.7">ShopNow</text>
+</svg>

@@ -1,0 +1,104 @@
+/* ==========================================================
+   SHOPNOW - DARK MODE
+   ========================================================== */
+
+body.dark {
+    background: #020617;
+    color: #e5e7eb;
+}
+
+body.dark .product-card,
+body.dark .category-card,
+body.dark .auth-container,
+body.dark .profile-card,
+body.dark .edit-profile,
+body.dark .stat-card,
+body.dark .cart-items,
+body.dark .cart-summary,
+body.dark .benefit,
+body.dark .description-box,
+body.dark .review-card,
+body.dark .order-card,
+body.dark .invoice-container,
+body.dark .success-box,
+body.dark .admin-card,
+body.dark .admin-table-container,
+body.dark .modal-content,
+body.dark .payment-admin-card,
+body.dark .checkout-form,
+body.dark .order-summary {
+    background: #111827;
+    color: #e5e7eb;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .4);
+}
+
+body.dark .product-info h3,
+body.dark h1, body.dark h2, body.dark h3 {
+    color: #f1f5f9;
+}
+
+body.dark .product-price,
+body.dark .detail-price { color: #60a5fa; }
+
+body.dark .btn-wishlist,
+body.dark .qty-control button,
+body.dark .quantity button,
+body.dark .wishlist-btn,
+body.dark .voucher button,
+body.dark .btn-icon,
+body.dark .btn-secondary {
+    background: #1e293b;
+    color: #e5e7eb;
+}
+
+body.dark input,
+body.dark select,
+body.dark textarea {
+    background: #1e293b;
+    color: #f1f5f9;
+    border-color: #334155;
+}
+
+body.dark .input-icon input { background: #1e293b; }
+
+body.dark .auth-image { background: #1e293b; }
+
+body.dark .demo-account { background: #1e293b; color: #94a3b8; }
+
+body.dark hr,
+body.dark .cart-item,
+body.dark .order-card-items,
+body.dark .admin-table th,
+body.dark .admin-table td {
+    border-color: #334155;
+}
+
+body.dark .admin-table th { background: #0f172a; color: #94a3b8; }
+
+body.dark .empty-state,
+body.dark p,
+body.dark .product-info p,
+body.dark .cart-item-info p,
+body.dark .summary-row {
+    color: #94a3b8;
+}
+
+body.dark .page-header p,
+body.dark .filter-box label,
+body.dark .form-group label {
+    color: #94a3b8;
+}
+
+body.dark .dark-btn {
+    background: #1e293b;
+    color: #f1f5f9;
+}
+
+body.dark .admin-sidebar { background: #000000; }
+
+body.dark footer { background: #000000; }
+
+body.dark .profile-menu a:hover { background: #1e293b; }
+
+body.dark .description-box ul,
+body.dark .review-card p { color: #94a3b8; }
