@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+ShopNow Admin | Kelola Produk
+</title>
+
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/darkmode.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+
+<!-- ================= ADMIN LAYOUT ================= -->
+
+
+<div class="admin-layout">
+
+
+
+
+
+<!-- ================= SIDEBAR ================= -->
+
+
+<aside class="admin-sidebar">
+
+
+<div class="admin-logo">
+
+
+<i class="fa-solid fa-shop"></i>
+
+
+ShopNow Admin
+
+
+</div>
+
+
+
+
+
+
+<ul>
+
+
+<li>
+
+
+<a href="admin.html">
+
+
+<i class="fa-solid fa-chart-line"></i>
+
+
+Dashboard
+
+
+</a>
+
+
+</li>
+
+
+
+
+
+
+<li class="active">
+
+
+<a href="admin-products.html">
+
+
+<i class="fa-solid fa-box"></i>
+
+
+Produk
+
+
+</a>
+
+
+</li>
+
+
+
+
+
+
+<li>
+
+
+<a href="admin-orders.html">
+
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+
+Pesanan
+
+
+</a>
+
+
+</li>
+
+
+
+
+
+
+<li>
+
+
+<a href="admin-payment.html">
+
+
+<i class="fa-solid fa-credit-card"></i>
+
+
+Pembayaran
+
+
+</a>
+
+
+</li>
+
+
+
+
+
+
+<li>
+
+
+<a href="index.html">
+
+
+<i class="fa-solid fa-house"></i>
+
+
+Website
+
+
+</a>
+
+
+</li>
+
+
+
+
+
+
+<li>
+
+
+<a href="#" id="logoutAdmin">
+
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+
+Logout
+
+
+</a>
+
+
+</li>
+
+
+
+</ul>
+
+
+
+</aside>
+
+
+
+
+
+
+
+
+
+<!-- ================= CONTENT ================= -->
+
+
+<main class="admin-content">
+
+
+
+
+
+<header class="admin-header">
+
+
+<h1>
+
+Kelola Produk
+
+</h1>
+
+
+
+<div>
+
+
+<i class="fa-solid fa-user-shield"></i>
+
+
+Administrator
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+
+
+
+<!-- ================= TOOLBAR ================= -->
+
+
+<section class="admin-toolbar">
+
+
+
+<div class="admin-search">
+
+
+<input
+
+type="text"
+
+id="searchProduct"
+
+placeholder="Cari produk...">
+
+
+<button>
+
+
+<i class="fa-solid fa-search"></i>
+
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<button
+
+class="btn-primary"
+
+id="openAddProduct">
+
+
+<i class="fa-solid fa-plus"></i>
+
+
+Tambah Produk
+
+
+</button>
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ================= PRODUCT TABLE ================= -->
+
+
+<section class="admin-section">
+
+
+
+<div class="admin-table-container">
+
+
+
+<table class="admin-table">
+
+
+
+<thead>
+
+
+<tr>
+
+
+<th>
+
+No
+
+</th>
+
+
+<th>
+
+Gambar
+
+</th>
+
+
+<th>
+
+Nama Produk
+
+</th>
+
+
+<th>
+
+Kategori
+
+</th>
+
+
+<th>
+
+Harga
+
+</th>
+
+
+<th>
+
+Stok
+
+</th>
+
+
+<th>
+
+Status
+
+</th>
+
+
+<th>
+
+Aksi
+
+</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+
+<tbody id="productData">
+
+
+<!-- DATA PRODUK DARI JS -->
+
+
+</tbody>
+
+
+
+</table>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+</main>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- ================= MODAL TAMBAH PRODUK ================= -->
+
+
+<div
+
+class="modal"
+
+id="productModal">
+
+
+
+<div class="modal-content">
+
+
+
+<h2 id="modalTitle">
+
+Tambah Produk
+
+</h2>
+
+
+
+
+
+
+<form id="productForm">
+
+
+
+
+
+<div class="form-group">
+
+
+<label>
+
+Nama Produk
+
+</label>
+
+
+<input
+
+type="text"
+
+id="nameProduct"
+
+placeholder="Nama produk"
+
+required>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="form-group">
+
+
+<label>
+
+Kategori
+
+</label>
+
+
+<select id="categoryProduct">
+
+
+<option value="Sepatu">
+
+Sepatu
+
+</option>
+
+
+<option value="Fashion">
+
+Fashion
+
+</option>
+
+
+<option value="Elektronik">
+
+Elektronik
+
+</option>
+
+
+<option value="Gadget">
+
+Gadget
+
+</option>
+
+
+<option value="Aksesoris">
+
+Aksesoris
+
+</option>
+
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="form-group">
+
+
+<label>
+
+Harga
+
+</label>
+
+
+<input
+
+type="number"
+
+id="priceProduct"
+
+placeholder="Harga"
+
+required>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="form-group">
+
+
+<label>
+
+Stok
+
+</label>
+
+
+<input
+
+type="number"
+
+id="stockProduct"
+
+placeholder="Jumlah stok"
+
+required>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="form-group">
+
+
+<label>
+
+Gambar Produk
+
+</label>
+
+
+<input
+
+type="text"
+
+id="imageProduct"
+
+placeholder="images/products/nama.jpg">
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="form-group">
+
+
+<label>
+
+Deskripsi
+
+</label>
+
+
+<textarea
+
+id="descriptionProduct"
+
+rows="4"
+
+placeholder="Deskripsi produk">
+
+</textarea>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="modal-action">
+
+
+<button
+
+type="submit"
+
+class="btn-primary">
+
+
+Simpan
+
+
+</button>
+
+
+
+
+
+<button
+
+type="button"
+
+id="closeProductModal">
+
+
+Batal
+
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+</form>
+
+
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- ================= TOAST ================= -->
+
+
+<div id="toast">
+
+Produk berhasil disimpan
+
+</div>
+
+
+
+
+
+
+
+
+
+<script src="js/storage-setup.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/darkmode.js"></script>
+<script src="js/admin-products.js"></script>
+
+
+
+</body>
+
+</html>

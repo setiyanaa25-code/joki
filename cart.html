@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNow | Keranjang Belanja</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo"><i class="fa-solid fa-bag-shopping"></i> ShopNow</div>
+
+        <div class="search-box">
+            <input id="searchInput" type="text" placeholder="Cari produk...">
+            <button onclick="searchProduct()"><i class="fa-solid fa-search"></i></button>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Produk</a>
+            <a href="wishlist.html"><i class="fa-solid fa-heart"></i><span id="wishlistCount">0</span></a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i><span id="cartCount">0</span></a>
+            <a href="profile.html" id="profileLink" style="display: none;">Profil</a>
+            <a href="login.html" id="loginLink">Login</a>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <h1>Keranjang Belanja</h1>
+        <p>Periksa kembali produk sebelum pembayaran</p>
+    </section>
+
+    <section class="cart-section">
+        <div class="cart-container">
+            <div class="cart-items">
+                <h2>Produk Saya</h2>
+                <div id="cartList"></div>
+                <div id="emptyCart" class="empty-state" style="display:none;">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <h2>Keranjang Kosong</h2>
+                    <p>Belum ada produk.</p>
+                    <a href="products.html"><button class="btn-primary">Mulai Belanja</button></a>
+                </div>
+            </div>
+
+            <div class="cart-summary">
+                <h2>Ringkasan</h2>
+                <div class="summary-row"><span>Subtotal</span><strong id="subtotal">Rp0</strong></div>
+                <div class="summary-row"><span>Ongkir</span><strong id="shipping">Rp0</strong></div>
+                <div class="voucher">
+                    <h3>Voucher</h3>
+                    <input id="voucherCode" type="text" placeholder="Contoh: SHOP10">
+                    <button onclick="applyVoucher()">Gunakan</button>
+                    <p id="voucherMessage"></p>
+                </div>
+                <div class="summary-row total"><span>Total</span><strong id="totalPrice">Rp0</strong></div>
+                <button onclick="goCheckout()" class="checkout-btn"><i class="fa-solid fa-credit-card"></i> Checkout</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits">
+        <div class="benefit"><i class="fa-solid fa-truck-fast"></i> <h3>Pengiriman Cepat</h3><p>1-3 Hari</p></div>
+        <div class="benefit"><i class="fa-solid fa-credit-card"></i> <h3>Pembayaran Aman</h3><p>QRIS, Debit, COD</p></div>
+        <div class="benefit"><i class="fa-solid fa-shield"></i> <h3>Garansi Produk</h3><p>7 Hari Return</p></div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div><h3>ShopNow</h3><p>Marketplace terpercaya.</p></div>
+            <div><h3>Menu</h3><ul><li>Home</li><li>Produk</li><li>Wishlist</li><li>Cart</li></ul></div>
+            <div><h3>Pembayaran</h3><p>QRIS</p><p>Debit Card</p><p>COD</p></div>
+            <div><h3>Social Media</h3><i class="fab fa-facebook"></i> <i class="fab fa-instagram"></i> <i class="fab fa-whatsapp"></i></div>
+        </div>
+        <p class="copyright">© 2026 ShopNow</p>
+    </footer>
+
+    <div id="toast"></div>
+    <button id="darkModeBtn" class="dark-btn">🌙</button>
+
+    <script src="js/utils.js"></script>
+    <script src="js/storage-setup.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/darkmode.js"></script>
+
+    <script>
+        // Logika Toggle Login/Profil
+        document.addEventListener("DOMContentLoaded", () => {
+            const user = localStorage.getItem('user');
+            const profileLink = document.getElementById('profileLink');
+            const loginLink = document.getElementById('loginLink');
+            
+            if (user) {
+                profileLink.style.display = 'inline-block';
+                loginLink.style.display = 'none';
+            }
+
+            // Proteksi klik Profil
+            profileLink.addEventListener('click', function(e) {
+                if (!user) {
+                    e.preventDefault();
+                    showToast("Silakan login terlebih dahulu");
+                    setTimeout(() => window.location.href = "login.html", 1000);
+                }
+            });
+        });
+    </script>
+</body>
+</html>

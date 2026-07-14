@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+ShopNow Admin | Kelola Pesanan
+</title>
+
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/darkmode.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+
+<!-- ================= ADMIN LAYOUT ================= -->
+
+
+<div class="admin-layout">
+
+
+
+
+
+
+<!-- SIDEBAR -->
+
+
+<aside class="admin-sidebar">
+
+
+<div class="admin-logo">
+
+<i class="fa-solid fa-shop"></i>
+
+ShopNow Admin
+
+</div>
+
+
+
+
+
+<ul>
+
+
+<li>
+
+<a href="admin.html">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+
+
+
+
+
+<li>
+
+<a href="admin-products.html">
+
+<i class="fa-solid fa-box"></i>
+
+Produk
+
+</a>
+
+</li>
+
+
+
+
+
+
+
+<li class="active">
+
+<a href="admin-orders.html">
+
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+
+Pesanan
+
+
+</a>
+
+
+</li>
+
+
+
+
+
+
+
+<li>
+
+<a href="admin-payment.html">
+
+
+<i class="fa-solid fa-money-check-dollar"></i>
+
+
+Pembayaran
+
+
+</a>
+
+
+</li>
+
+
+
+
+
+
+<li>
+
+<a href="index.html">
+
+
+<i class="fa-solid fa-house"></i>
+
+
+Website
+
+
+</a>
+
+
+</li>
+
+
+
+
+
+
+<li>
+
+<a href="#" id="logoutAdmin">
+
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+
+Logout
+
+
+</a>
+
+
+</li>
+
+
+
+</ul>
+
+
+
+</aside>
+
+
+
+
+
+
+
+
+
+<!-- CONTENT -->
+
+
+<main class="admin-content">
+
+
+
+
+
+<header class="admin-header">
+
+
+<h1>
+
+Kelola Pesanan
+
+</h1>
+
+
+
+
+<div>
+
+
+<i class="fa-solid fa-user-shield"></i>
+
+
+Administrator
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+
+
+
+<!-- STATISTIC ORDER -->
+
+
+<section class="admin-stat">
+
+
+
+
+
+<div class="admin-card">
+
+
+<i class="fa-solid fa-clock"></i>
+
+
+<div>
+
+
+<h2 id="waitingOrder">
+
+0
+
+</h2>
+
+
+<p>
+
+Menunggu
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="admin-card">
+
+
+<i class="fa-solid fa-box"></i>
+
+
+<div>
+
+
+<h2 id="processOrder">
+
+0
+
+</h2>
+
+
+<p>
+
+Diproses
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="admin-card">
+
+
+<i class="fa-solid fa-truck"></i>
+
+
+<div>
+
+
+<h2 id="shippingOrder">
+
+0
+
+</h2>
+
+
+<p>
+
+Dikirim
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="admin-card">
+
+
+<i class="fa-solid fa-check"></i>
+
+
+<div>
+
+
+<h2 id="finishOrder">
+
+0
+
+</h2>
+
+
+<p>
+
+Selesai
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- FILTER -->
+
+
+<section class="admin-toolbar">
+
+
+
+<div class="admin-search">
+
+
+<input
+
+type="text"
+
+id="searchOrder"
+
+placeholder="Cari invoice / customer...">
+
+
+<button>
+
+
+<i class="fa-solid fa-search"></i>
+
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<select id="statusFilter">
+
+
+<option value="all">
+
+Semua Status
+
+</option>
+
+
+<option value="Diproses">
+
+Diproses
+
+</option>
+
+
+<option value="Dikemas">
+
+Dikemas
+
+</option>
+
+
+<option value="Dikirim">
+
+Dikirim
+
+</option>
+
+
+<option value="Selesai">
+
+Selesai
+
+</option>
+
+
+</select>
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- TABLE ORDER -->
+
+
+<section class="admin-section">
+
+
+
+<div class="admin-table-container">
+
+
+
+<table class="admin-table">
+
+
+<thead>
+
+
+<tr>
+
+
+<th>
+
+No
+
+</th>
+
+
+<th>
+
+Invoice
+
+</th>
+
+
+<th>
+
+Customer
+
+</th>
+
+
+<th>
+
+Produk
+
+</th>
+
+
+<th>
+
+Total
+
+</th>
+
+
+<th>
+
+Pembayaran
+
+</th>
+
+
+<th>
+
+Status
+
+</th>
+
+
+<th>
+
+Aksi
+
+</th>
+
+
+
+</tr>
+
+
+</thead>
+
+
+
+
+<tbody id="orderData">
+
+
+<!-- DATA ORDER JS -->
+
+
+
+</tbody>
+
+
+
+</table>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+</main>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- ================= DETAIL MODAL ================= -->
+
+
+<div
+
+class="modal"
+
+id="orderModal">
+
+
+
+<div class="modal-content">
+
+
+
+<h2>
+
+Detail Pesanan
+
+</h2>
+
+
+
+
+<div id="orderDetail">
+
+
+</div>
+
+
+
+
+
+
+<button
+
+id="closeOrderModal"
+
+class="btn-primary">
+
+
+Tutup
+
+
+</button>
+
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- TOAST -->
+
+
+<div id="toast">
+
+Status pesanan berhasil diperbarui
+
+</div>
+
+
+
+
+
+
+
+
+
+<script src="js/storage-setup.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/darkmode.js"></script>
+<script src="js/admin-orders.js"></script>
+
+
+
+</body>
+
+
+</html>

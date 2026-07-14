@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+ShopNow | Login
+</title>
+
+
+
+<!-- CSS -->
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="css/darkmode.css">
+
+<link rel="stylesheet" href="css/responsive.css">
+
+
+
+
+
+<!-- ICON -->
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+</head>
+
+
+
+
+<body>
+
+
+
+<!-- ================= NAVBAR ================= -->
+
+
+<header class="navbar">
+
+
+<div class="logo">
+
+
+<i class="fa-solid fa-bag-shopping"></i>
+
+
+ShopNow
+
+
+</div>
+
+
+
+
+
+<nav>
+
+
+<a href="index.html">
+Home
+</a>
+
+
+
+<a href="products.html">
+Produk
+</a>
+
+
+
+<a href="register.html">
+Register
+</a>
+
+
+</nav>
+
+
+
+</header>
+
+
+
+
+
+
+
+
+
+<!-- ================= LOGIN ================= -->
+
+
+<section class="auth-section">
+
+
+
+<div class="auth-container">
+
+
+
+
+
+<div class="auth-image">
+
+
+<img
+
+src="images/banner/login.svg"
+
+alt="ShopNow Login">
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="auth-box">
+
+
+
+<h2>
+Login
+</h2>
+
+
+
+
+<p>
+Masuk ke akun ShopNow
+</p>
+
+
+
+
+
+
+
+
+
+<form id="loginForm">
+
+
+
+
+
+<div class="input-group">
+
+
+<label>
+Email
+</label>
+
+
+
+<div class="input-icon">
+
+
+<i class="fa-solid fa-envelope"></i>
+
+
+
+<input
+
+type="email"
+
+id="email"
+
+placeholder="Masukkan email"
+
+required>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="input-group">
+
+
+<label>
+Password
+</label>
+
+
+
+
+<div class="input-icon">
+
+
+
+<i class="fa-solid fa-lock"></i>
+
+
+
+
+<input
+
+type="password"
+
+id="password"
+
+placeholder="Masukkan password"
+
+required>
+
+
+
+
+
+<i
+
+class="fa-solid fa-eye"
+
+id="showPassword">
+
+</i>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="remember">
+
+
+<label>
+
+
+<input
+
+type="checkbox"
+
+id="remember">
+
+
+Ingat Saya
+
+
+</label>
+
+
+
+
+
+<a href="#">
+
+Lupa Password?
+
+</a>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<button
+
+type="submit"
+
+class="btn-primary">
+
+
+<i class="fa-solid fa-right-to-bracket"></i>
+
+
+Login
+
+
+</button>
+
+
+
+
+
+
+</form>
+
+
+
+
+
+
+
+
+
+<div class="divider">
+
+
+<span>
+atau
+</span>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="demo-account">
+
+
+<h4>
+Akun Demo
+</h4>
+
+
+
+<p>
+
+Admin:
+
+<br>
+
+admin@shopnow.com
+
+<br>
+
+admin123
+
+</p>
+
+
+
+
+
+<p>
+
+User:
+
+<br>
+
+user@shopnow.com
+
+<br>
+
+user123
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<p class="register-link">
+
+
+Belum punya akun?
+
+
+<a href="register.html">
+
+Daftar Sekarang
+
+</a>
+
+
+</p>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+
+<footer>
+
+
+<p class="copyright">
+
+© 2026 ShopNow All Rights Reserved
+
+</p>
+
+
+
+</footer>
+
+
+
+
+
+
+
+
+<!-- TOAST -->
+
+
+<div id="toast"></div>
+
+
+
+
+
+
+
+
+<!-- DARK MODE -->
+
+
+<button
+
+id="darkModeBtn"
+
+class="dark-btn">
+
+
+🌙
+
+
+</button>
+
+
+
+
+
+
+
+
+
+<!-- JAVASCRIPT -->
+
+
+<script src="js/storage-setup.js"></script>
+
+<script src="js/utils.js"></script>
+
+<script src="js/auth.js"></script>
+
+<script src="js/darkmode.js"></script>
+
+
+
+</body>
+
+
+</html>

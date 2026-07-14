@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopNow Admin | Verifikasi Pembayaran</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/darkmode.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="admin-layout">
+
+    <aside class="admin-sidebar">
+        <div class="admin-logo"><i class="fa-solid fa-shop"></i> ShopNow Admin</div>
+        <ul>
+            <li><a href="admin.html"><i class="fa-solid fa-chart-line"></i> Dashboard</a></li>
+            <li><a href="admin-products.html"><i class="fa-solid fa-box"></i> Produk</a></li>
+            <li><a href="admin-orders.html"><i class="fa-solid fa-cart-shopping"></i> Pesanan</a></li>
+            <li class="active"><a href="admin-payment.html"><i class="fa-solid fa-money-check-dollar"></i> Pembayaran</a></li>
+            <li><a href="admin-users.html"><i class="fa-solid fa-users"></i> User</a></li>
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Website</a></li>
+            <li><a href="#" id="logoutAdmin"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+        </ul>
+    </aside>
+
+    <main class="admin-content">
+        <header class="admin-header">
+            <h1>Verifikasi Pembayaran</h1>
+            <div><i class="fa-solid fa-user-shield"></i> Administrator</div>
+        </header>
+
+        <section class="admin-section">
+            <div id="paymentList"></div>
+        </section>
+    </main>
+
+</div>
+
+<div id="toast">Berhasil</div>
+
+<script src="js/storage-setup.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/darkmode.js"></script>
+<script src="js/admin-payment.js"></script>
+
+</body>
+</html>

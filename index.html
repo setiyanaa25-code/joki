@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ShopNow - Marketplace online terpercaya.">
+    <title>ShopNow | Online Shopping</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span>ShopNow</span>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Cari produk..." aria-label="Cari Produk">
+            <button type="button" aria-label="Cari">
+                <i class="fa-solid fa-search"></i>
+            </button>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Produk</a>
+            <a href="wishlist.html">
+                <i class="fa-solid fa-heart"></i>
+                <span id="wishlistCount">0</span>
+            </a>
+            <a href="cart.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cartCount">0</span>
+            </a>
+            
+            <a href="profile.html" id="profileLink" style="display: none;">Profil</a>
+            <a href="login.html" id="loginLink">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Belanja Online Lebih Mudah</h1>
+                <p>Temukan produk fashion, elektronik, dan kebutuhan terbaik.</p>
+                <a href="products.html" class="btn-primary">Mulai Belanja</a>
+            </div>
+            <div class="hero-image">
+                <img src="images/banner/hero.svg" alt="ShopNow Online Shopping">
+            </div>
+        </section>
+
+        <section class="categories">
+            <div class="section-title">
+                <h2>Kategori Produk</h2>
+            </div>
+            <div id="categoryContainer" class="category-container"></div>
+        </section>
+
+        <section class="new-product">
+            <div class="section-title">
+                <h2>Produk Terbaru</h2>
+                <a href="products.html">Lihat Semua</a>
+            </div>
+            <div id="newProduct" class="product-container"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ShopNow. All Rights Reserved.</p>
+    </footer>
+
+    <div id="toast"></div>
+    <button id="darkModeBtn" class="dark-btn" type="button" aria-label="Dark Mode">🌙</button>
+
+    <script src="js/utils.js"></script>
+    <script src="js/storage-setup.js"></script>
+    <script src="js/categories.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/darkmode.js"></script>
+    <script src="js/script.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const profileLink = document.getElementById('profileLink');
+            const loginLink = document.getElementById('loginLink');
+            const user = localStorage.getItem('user');
+
+            // Toggle visibility menu
+            if (user) {
+                profileLink.style.display = 'inline-block';
+                loginLink.style.display = 'none';
+            } else {
+                profileLink.style.display = 'none';
+                loginLink.style.display = 'inline-block';
+            }
+
+            // Proteksi akses manual ke profil
+            profileLink.addEventListener('click', function(e) {
+                if (!localStorage.getItem('user')) {
+                    e.preventDefault();
+                    showToast("Silakan login terlebih dahulu");
+                    setTimeout(() => window.location.href = "login.html", 1000);
+                }
+            });
+        });
+    </script>
+</body>
+</html>

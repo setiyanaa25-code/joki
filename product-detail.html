@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+ShopNow | Detail Produk
+</title>
+
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/darkmode.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+
+<!-- ================= NAVBAR ================= -->
+
+
+<header class="navbar">
+
+
+<div class="logo">
+
+<i class="fa-solid fa-bag-shopping"></i>
+
+ShopNow
+
+</div>
+
+
+
+
+
+<div class="search-box">
+
+
+<input 
+type="text"
+placeholder="Cari produk...">
+
+
+<button>
+
+<i class="fa-solid fa-search"></i>
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+<nav>
+
+
+<a href="index.html">
+
+Home
+
+</a>
+
+
+
+<a href="products.html">
+
+Produk
+
+</a>
+
+
+
+<a href="wishlist.html">
+
+<i class="fa-solid fa-heart"></i>
+
+</a>
+
+
+
+
+<a href="cart.html">
+
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+
+<span id="cartCount">
+
+0
+
+</span>
+
+
+</a>
+
+
+
+
+<a href="profile.html">
+
+Profile
+
+</a>
+
+
+
+</nav>
+
+
+
+</header>
+
+
+
+
+
+
+
+
+
+<!-- ================= PRODUCT DETAIL ================= -->
+
+
+<section class="product-detail-section">
+
+
+
+<div class="detail-container">
+
+
+
+
+
+
+<!-- IMAGE -->
+
+
+<div class="product-image-box">
+
+
+<img 
+
+id="productImage"
+
+src="images/products/default.svg"
+
+alt="Product">
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- INFORMATION -->
+
+
+<div class="product-info-detail">
+
+
+
+<h1 id="productName">
+
+Nama Produk
+
+</h1>
+
+
+
+
+
+<div class="rating">
+
+
+<i class="fa-solid fa-star"></i>
+
+<i class="fa-solid fa-star"></i>
+
+<i class="fa-solid fa-star"></i>
+
+<i class="fa-solid fa-star"></i>
+
+<i class="fa-solid fa-star"></i>
+
+
+<span>
+
+(120 Review)
+
+</span>
+
+
+</div>
+
+
+
+
+
+
+
+
+<h2 
+class="detail-price"
+
+id="productPrice">
+
+
+Rp0
+
+</h2>
+
+
+
+
+
+
+
+
+
+<p 
+id="productDescription">
+
+
+Deskripsi produk
+
+
+</p>
+
+
+
+
+
+
+
+
+<div class="stock">
+
+
+<i class="fa-solid fa-box"></i>
+
+
+Stok :
+
+<span id="productStock">
+
+0
+
+</span>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="quantity">
+
+
+<button id="minusQty">
+
+-
+
+</button>
+
+
+
+<input 
+
+type="number"
+
+id="quantity"
+
+value="1"
+
+min="1">
+
+
+
+<button id="plusQty">
+
++
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="action-button">
+
+
+
+<button
+
+class="btn-primary"
+
+id="addCartBtn">
+
+
+<i class="fa-solid fa-cart-plus"></i>
+
+
+Tambah Keranjang
+
+
+</button>
+
+
+
+
+
+
+
+<button
+
+class="wishlist-btn"
+
+id="wishlistBtn">
+
+
+<i class="fa-solid fa-heart"></i>
+
+
+Wishlist
+
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<button
+
+class="buy-now"
+
+id="buyNowBtn">
+
+
+Beli Sekarang
+
+
+</button>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ================= PRODUCT INFORMATION ================= -->
+
+
+<section class="description-section">
+
+
+<h2>
+
+Informasi Produk
+
+</h2>
+
+
+
+<div class="description-box">
+
+
+
+<h3>
+
+Spesifikasi
+
+</h3>
+
+
+<ul>
+
+
+<li>
+
+Produk Original
+
+</li>
+
+
+<li>
+
+Kualitas Premium
+
+</li>
+
+
+<li>
+
+Garansi Resmi
+
+</li>
+
+
+<li>
+
+Pengiriman Cepat
+
+</li>
+
+
+</ul>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ================= REVIEW ================= -->
+
+
+
+<section class="review-section">
+
+
+<h2>
+
+Review Pelanggan
+
+</h2>
+
+
+
+
+
+<div class="review-container">
+
+
+
+<div class="review-card">
+
+
+<h3>
+
+Budi
+
+</h3>
+
+
+<p>
+
+⭐⭐⭐⭐⭐
+
+</p>
+
+
+<p>
+
+Barang sesuai deskripsi.
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="review-card">
+
+
+<h3>
+
+Siti
+
+</h3>
+
+
+<p>
+
+⭐⭐⭐⭐⭐
+
+</p>
+
+
+<p>
+
+Pengiriman cepat.
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="review-card">
+
+
+<h3>
+
+Andi
+
+</h3>
+
+
+<p>
+
+⭐⭐⭐⭐
+
+</p>
+
+
+<p>
+
+Produk bagus.
+
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ================= RELATED PRODUCT ================= -->
+
+
+<section class="related-product">
+
+
+<h2>
+
+Produk Terkait
+
+</h2>
+
+
+
+
+<div 
+
+class="product-container"
+
+id="relatedProducts">
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ================= FOOTER ================= -->
+
+
+
+<footer>
+
+
+
+<div class="footer-grid">
+
+
+<div>
+
+
+<h3>
+
+ShopNow
+
+</h3>
+
+
+<p>
+
+Belanja online terpercaya.
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div>
+
+
+<h3>
+
+Layanan
+
+</h3>
+
+
+<ul>
+
+<li>
+
+FAQ
+
+</li>
+
+<li>
+
+Kontak
+
+</li>
+
+<li>
+
+Privacy
+
+</li>
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+
+<div>
+
+
+<h3>
+
+Pembayaran
+
+</h3>
+
+
+<p>
+
+QRIS
+
+</p>
+
+
+<p>
+
+Debit
+
+</p>
+
+
+<p>
+
+COD
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div>
+
+
+<h3>
+
+Follow
+
+</h3>
+
+
+<i class="fab fa-instagram"></i>
+
+
+<i class="fab fa-facebook"></i>
+
+
+<i class="fab fa-whatsapp"></i>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<p class="copyright">
+
+
+© 2025 ShopNow
+
+
+</p>
+
+
+</footer>
+
+
+
+
+
+
+
+
+
+<!-- TOAST -->
+
+
+<div id="toast">
+
+Produk berhasil ditambahkan
+
+</div>
+
+
+
+
+
+
+
+
+
+<button
+
+id="darkModeBtn"
+
+class="dark-btn">
+
+
+🌙
+
+
+</button>
+
+
+
+
+
+
+
+
+
+<script src="js/storage-setup.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/darkmode.js"></script>
+<script src="js/script.js"></script>
+
+<script src="js/product-detail.js"></script>
+
+
+
+</body>
+
+</html>

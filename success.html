@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+ShopNow | Pesanan Berhasil
+</title>
+
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/darkmode.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+
+
+<div class="logo">
+
+<i class="fa-solid fa-bag-shopping"></i>
+
+ShopNow
+
+</div>
+
+
+
+
+<nav>
+
+
+<a href="index.html">
+Home
+</a>
+
+
+<a href="products.html">
+Produk
+</a>
+
+
+<a href="cart.html">
+Cart
+</a>
+
+
+<a href="profile.html">
+Profile
+</a>
+
+
+</nav>
+
+
+</header>
+
+
+
+
+
+
+
+
+<!-- SUCCESS -->
+
+<section class="success-section">
+
+
+<div class="success-box">
+
+
+
+<i class="fa-solid fa-circle-check"></i>
+
+
+
+<h1>
+
+Pesanan Berhasil!
+
+</h1>
+
+
+
+<p>
+
+Terima kasih sudah berbelanja di ShopNow.
+
+</p>
+
+
+
+<p>
+
+Pesanan kamu sedang diproses.
+
+</p>
+
+
+
+
+
+<div class="order-info">
+
+
+<h3>
+
+Detail Pesanan
+
+</h3>
+
+
+<p id="orderDate">
+
+Tanggal : -
+
+</p>
+
+
+
+<p id="orderTotal">
+
+Total : -
+
+</p>
+
+
+
+</div>
+
+
+
+
+
+
+
+<a href="products.html">
+
+
+<button class="btn-primary">
+
+Belanja Lagi
+
+</button>
+
+
+</a>
+
+
+
+
+
+
+<a href="index.html">
+
+
+<button class="btn-secondary">
+
+Kembali Home
+
+</button>
+
+
+</a>
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<footer>
+
+
+<p class="copyright">
+
+© 2025 ShopNow All Rights Reserved.
+
+</p>
+
+
+</footer>
+
+
+
+
+
+
+
+<button
+
+id="darkModeBtn"
+
+class="dark-btn">
+
+🌙
+
+</button>
+
+
+
+
+
+
+
+<script>
+
+
+// Ambil order terakhir
+
+
+let orders = JSON.parse(
+
+localStorage.getItem("orders")
+
+) || [];
+
+
+
+if(orders.length > 0){
+
+
+let lastOrder =
+
+orders[orders.length - 1];
+
+
+
+
+document.getElementById(
+"orderDate"
+).innerHTML =
+
+"Tanggal : " + lastOrder.date;
+
+
+
+
+
+document.getElementById(
+"orderTotal"
+).innerHTML =
+
+"Total : " +
+
+new Intl.NumberFormat(
+"id-ID",
+{
+style:"currency",
+currency:"IDR"
+}
+).format(lastOrder.total);
+
+
+
+}
+
+
+
+</script>
+
+
+
+
+<script src="js/darkmode.js"></script>
+
+
+</body>
+
+</html>

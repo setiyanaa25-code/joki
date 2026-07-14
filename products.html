@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNow | Products</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo"><i class="fa-solid fa-bag-shopping"></i> ShopNow</div>
+        
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Cari produk...">
+            <button onclick="searchProduct()"><i class="fa-solid fa-search"></i></button>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Produk</a>
+            <a href="wishlist.html"><i class="fa-solid fa-heart"></i><span id="wishlistCount">0</span></a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i><span id="cartCount">0</span></a>
+            <a href="profile.html" id="profileLink" style="display: none;">Profile</a>
+            <a href="login.html" id="loginLink">Login</a>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <h1>Semua Produk</h1>
+        <p>Temukan produk terbaik untuk kebutuhanmu</p>
+    </section>
+
+    <section class="filter-section">
+        <div class="filter-box">
+            <label>Kategori</label>
+            <select id="categoryFilter">
+                <option value="all">Semua Kategori</option>
+                <option value="Fashion">Fashion</option>
+                <option value="Sepatu">Sepatu</option>
+                <option value="Elektronik">Elektronik</option>
+                <option value="Gadget">Gadget</option>
+                <option value="Aksesoris">Aksesoris</option>
+            </select>
+        </div>
+        <div class="filter-box">
+            <label>Harga</label>
+            <select id="priceFilter">
+                <option value="all">Semua Harga</option>
+                <option value="100000">Dibawah 100 Ribu</option>
+                <option value="500000">Dibawah 500 Ribu</option>
+                <option value="1000000">Dibawah 1 Juta</option>
+            </select>
+        </div>
+        <div class="filter-box">
+            <label>Urutkan</label>
+            <select id="sortProduct">
+                <option value="default">Default</option>
+                <option value="low">Harga Terendah</option>
+                <option value="high">Harga Tertinggi</option>
+                <option value="name">Nama Produk</option>
+            </select>
+        </div>
+    </section>
+
+    <section class="products-section">
+        <div id="productList" class="product-container"></div>
+    </section>
+
+    <div id="pagination" class="pagination"></div>
+
+    <footer>
+        <div class="footer-grid">
+            <div><h3>ShopNow</h3><p>Marketplace online terpercaya.</p></div>
+            <div><h3>Menu</h3><ul><li><a href="index.html">Home</a></li><li><a href="products.html">Produk</a></li><li><a href="cart.html">Cart</a></li></ul></div>
+            <div><h3>Bantuan</h3><ul><li>FAQ</li><li>Kontak</li><li>Privacy Policy</li></ul></div>
+            <div><h3>Pembayaran</h3><p>QRIS</p><p>Debit Card</p><p>COD</p></div>
+        </div>
+        <p class="copyright">© 2026 ShopNow All Rights Reserved</p>
+    </footer>
+
+    <div id="toast"></div>
+    <button id="darkModeBtn" class="dark-btn">🌙</button>
+
+    <script src="js/utils.js"></script>
+    <script src="js/storage-setup.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/darkmode.js"></script>
+
+    <script>
+        // Proteksi klik profile link
+        document.getElementById('profileLink').addEventListener('click', function(e) {
+            if (!localStorage.getItem('user')) {
+                e.preventDefault();
+                window.location.href = "login.html";
+            }
+        });
+    </script>
+</body>
+</html>

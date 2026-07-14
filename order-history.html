@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+ShopNow | Riwayat Pesanan
+</title>
+
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/darkmode.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- ================= NAVBAR ================= -->
+
+
+<header class="navbar">
+
+
+<div class="logo">
+
+<i class="fa-solid fa-bag-shopping"></i>
+
+ShopNow
+
+</div>
+
+
+
+
+
+<nav>
+
+
+<a href="index.html">
+
+Home
+
+</a>
+
+
+<a href="products.html">
+
+Produk
+
+</a>
+
+
+<a href="cart.html">
+
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+
+Cart
+
+
+</a>
+
+
+
+<a href="order-history.html">
+
+Pesanan
+
+</a>
+
+
+
+
+<a href="profile.html">
+
+Profile
+
+</a>
+
+
+
+</nav>
+
+
+</header>
+
+
+
+
+
+
+
+
+
+<!-- ================= HEADER ================= -->
+
+
+<section class="page-header">
+
+
+<h1>
+
+Riwayat Pesanan
+
+</h1>
+
+
+<p>
+
+Lihat semua transaksi belanja kamu
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ================= ORDER HISTORY ================= -->
+
+
+<section class="history-section">
+
+
+
+<div class="history-container"
+
+id="orderHistory">
+
+
+
+<!-- ORDER DARI JAVASCRIPT -->
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<div 
+id="emptyOrder"
+
+class="empty-state">
+
+
+
+<i class="fa-solid fa-box-open"></i>
+
+
+
+<h2>
+
+Belum Ada Pesanan
+
+</h2>
+
+
+
+<p>
+
+Kamu belum melakukan transaksi.
+
+</p>
+
+
+
+
+<a href="products.html">
+
+
+<button class="btn-primary">
+
+
+Mulai Belanja
+
+
+</button>
+
+
+</a>
+
+
+
+</div>
+
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ================= TRACKING INFO ================= -->
+
+
+<section class="tracking-info">
+
+
+<h2>
+
+Status Pengiriman
+
+</h2>
+
+
+
+
+
+<div class="tracking-main">
+
+
+
+<div class="track-step active">
+
+
+<div class="circle">
+
+1
+
+</div>
+
+
+<p>
+
+Diproses
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="line"></div>
+
+
+
+
+
+
+<div class="track-step">
+
+
+<div class="circle">
+
+2
+
+</div>
+
+
+<p>
+
+Dikemas
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="line"></div>
+
+
+
+
+
+
+<div class="track-step">
+
+
+<div class="circle">
+
+3
+
+</div>
+
+
+<p>
+
+Dikirim
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="line"></div>
+
+
+
+
+
+
+<div class="track-step">
+
+
+<div class="circle">
+
+4
+
+</div>
+
+
+<p>
+
+Selesai
+
+</p>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ================= FOOTER ================= -->
+
+
+<footer>
+
+
+
+<div class="footer-grid">
+
+
+
+<div>
+
+
+<h3>
+
+ShopNow
+
+</h3>
+
+
+<p>
+
+Marketplace online terpercaya.
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div>
+
+
+<h3>
+
+Menu
+
+</h3>
+
+
+<ul>
+
+
+<li>
+
+Home
+
+</li>
+
+
+<li>
+
+Produk
+
+</li>
+
+
+<li>
+
+Cart
+
+</li>
+
+
+<li>
+
+Wishlist
+
+</li>
+
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+
+<div>
+
+
+<h3>
+
+Pembayaran
+
+</h3>
+
+
+<p>
+
+QRIS
+
+</p>
+
+
+<p>
+
+Debit Card
+
+</p>
+
+
+<p>
+
+COD
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div>
+
+
+<h3>
+
+Kontak
+
+</h3>
+
+
+<p>
+
+Customer Service
+
+</p>
+
+
+<p>
+
+Whatsapp
+
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<p class="copyright">
+
+© 2025 ShopNow
+
+</p>
+
+
+</footer>
+
+
+
+
+
+
+
+
+
+<!-- TOAST -->
+
+
+<div id="toast">
+
+Berhasil
+
+</div>
+
+
+
+
+
+
+
+
+
+<button
+
+id="darkModeBtn"
+
+class="dark-btn">
+
+
+🌙
+
+
+</button>
+
+
+
+
+
+
+
+
+<script src="js/storage-setup.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/darkmode.js"></script>
+<script src="js/script.js"></script>
+
+<script src="js/order-history.js"></script>
+
+
+
+</body>
+
+</html>
